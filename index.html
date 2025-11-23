@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Jogo de Xadrez</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>♔ Jogo de Xadrez ♚</h1>
+            <div class="game-info">
+                <div class="turn-indicator">
+                    <span>Turno:</span>
+                    <span id="current-turn">Brancas</span>
+                </div>
+                <button id="reset-btn" class="reset-button">Novo Jogo</button>
+            </div>
+        </header>
+        
+        <div class="chess-board-container">
+            <div id="chess-board" class="chess-board"></div>
+        </div>
+        
+        <div class="status-message" id="status-message"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
